@@ -1,3 +1,11 @@
+> [!IMPORTANT]
+>
+> **This repository has moved to [noshiro-pf/mono](https://github.com/noshiro-pf/mono).**
+>
+> Development continues at [`libs/ts-codemod-lib`](https://github.com/noshiro-pf/mono/tree/main/libs/ts-codemod-lib).
+> The full commit history and every tag came along; releases and issues stay
+> readable here.
+
 # ts-codemod-lib
 
 [![npm version](https://img.shields.io/npm/v/ts-codemod-lib.svg)](https://www.npmjs.com/package/ts-codemod-lib)
